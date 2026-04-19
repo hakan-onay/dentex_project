@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+outputs/logs/*.json
+
+# Large outputs
+outputs/predictions/
+outputs/figures/
+outputs/xai_maps/
+outputs/reliability/
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+data/splits/
+
+# Cache
+.cache/
